@@ -4996,7 +4996,7 @@ type PluginA struct {
 <em>optional</em></p>
 </div></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
-<p>Cores specifies the number of cores inside the vmi. Must be a value greater or equal 1.</p>
+<p>Cores specifies the number of cores inside the vmi. Defaults to 1 if omitted or set to 0.</p>
 </div></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p>integer (int64)</p>
@@ -5092,7 +5092,7 @@ type PluginA struct {
 <em>optional</em></p>
 </div></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
-<p>Sockets specifies the number of sockets inside the vmi. Must be a value greater or equal 1.</p>
+<p>Sockets specifies the number of sockets inside the vmi. Defaults to 1 if omitted or set to 0. If cores, sockets and threads are all omitted or set to 0, sockets defaults to the CPU limit, if specified, or the CPU request, rounded up to the nearest integer.</p>
 </div></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p>integer (int64)</p>
@@ -5104,7 +5104,7 @@ type PluginA struct {
 <em>optional</em></p>
 </div></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
-<p>Threads specifies the number of threads inside the vmi. Must be a value greater or equal 1.</p>
+<p>Threads specifies the number of threads inside the vmi. Defaults to 1 if omitted or set to 0.</p>
 </div></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p>integer (int64)</p>
