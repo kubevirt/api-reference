@@ -439,7 +439,18 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div id="toc" class="toc2">
 <div id="toctitle">Table of Contents</div>
 <ul class="sectlevel1">
-<li><a href="#_top_level_api_objects">Top Level API Objects</a></li>
+<li><a href="#_top_level_api_objects">Top Level API Objects</a>
+<ul class="sectlevel2">
+<li><a href="#_kubevirt_iov1">kubevirt.io/v1</a></li>
+<li><a href="#_backup_kubevirt_iov1beta1">backup.kubevirt.io/v1beta1</a></li>
+<li><a href="#_clone_kubevirt_iov1beta1">clone.kubevirt.io/v1beta1</a></li>
+<li><a href="#_export_kubevirt_iov1">export.kubevirt.io/v1</a></li>
+<li><a href="#_instancetype_kubevirt_iov1beta1">instancetype.kubevirt.io/v1beta1</a></li>
+<li><a href="#_migrations_kubevirt_iov1alpha1">migrations.kubevirt.io/v1alpha1</a></li>
+<li><a href="#_pool_kubevirt_iov1beta1">pool.kubevirt.io/v1beta1</a></li>
+<li><a href="#_snapshot_kubevirt_iov1beta1">snapshot.kubevirt.io/v1beta1</a></li>
+</ul>
+</li>
 <li><a href="#_definitions">Definitions</a>
 <ul class="sectlevel2">
 <li><a href="#_io_k8s_api_core_v1_affinity">io.k8s.api.core.v1.Affinity</a></li>
@@ -887,12 +898,166 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div class="sect1">
 <h2 id="_top_level_api_objects">Top Level API Objects</h2>
 <div class="sectionbody">
+<div class="sect2">
+<h3 id="_kubevirt_iov1">kubevirt.io/v1</h3>
 <div class="ulist">
 <ul>
 <li>
-<p><a href="#_v1_domainspec">v1.DomainSpec</a></p>
+<p><a href="#_v1_virtualmachineinstance">v1.VirtualMachineInstance</a></p>
+</li>
+<li>
+<p><a href="#_v1_virtualmachineinstancelist">v1.VirtualMachineInstanceList</a></p>
+</li>
+<li>
+<p><a href="#_v1_virtualmachineinstancereplicaset">v1.VirtualMachineInstanceReplicaSet</a></p>
+</li>
+<li>
+<p><a href="#_v1_virtualmachineinstancereplicasetlist">v1.VirtualMachineInstanceReplicaSetList</a></p>
+</li>
+<li>
+<p><a href="#_v1_virtualmachineinstancepreset">v1.VirtualMachineInstancePreset</a></p>
+</li>
+<li>
+<p><a href="#_v1_virtualmachineinstancepresetlist">v1.VirtualMachineInstancePresetList</a></p>
+</li>
+<li>
+<p><a href="#_v1_virtualmachineinstancemigration">v1.VirtualMachineInstanceMigration</a></p>
+</li>
+<li>
+<p><a href="#_v1_virtualmachineinstancemigrationlist">v1.VirtualMachineInstanceMigrationList</a></p>
+</li>
+<li>
+<p><a href="#_v1_virtualmachine">v1.VirtualMachine</a></p>
+</li>
+<li>
+<p><a href="#_v1_virtualmachinelist">v1.VirtualMachineList</a></p>
+</li>
+<li>
+<p><a href="#_v1_kubevirt">v1.KubeVirt</a></p>
+</li>
+<li>
+<p><a href="#_v1_kubevirtlist">v1.KubeVirtList</a></p>
 </li>
 </ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_backup_kubevirt_iov1beta1">backup.kubevirt.io/v1beta1</h3>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="#_v1beta1_virtualmachinebackup">v1beta1.VirtualMachineBackup</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachinebackuplist">v1beta1.VirtualMachineBackupList</a></p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_clone_kubevirt_iov1beta1">clone.kubevirt.io/v1beta1</h3>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="#_v1beta1_virtualmachineclone">v1beta1.VirtualMachineClone</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachineclonelist">v1beta1.VirtualMachineCloneList</a></p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_export_kubevirt_iov1">export.kubevirt.io/v1</h3>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="#_v1_virtualmachineexport">v1.VirtualMachineExport</a></p>
+</li>
+<li>
+<p><a href="#_v1_virtualmachineexportlist">v1.VirtualMachineExportList</a></p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_instancetype_kubevirt_iov1beta1">instancetype.kubevirt.io/v1beta1</h3>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="#_v1beta1_virtualmachineinstancetype">v1beta1.VirtualMachineInstancetype</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachineinstancetypelist">v1beta1.VirtualMachineInstancetypeList</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachineclusterinstancetype">v1beta1.VirtualMachineClusterInstancetype</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachineclusterinstancetypelist">v1beta1.VirtualMachineClusterInstancetypeList</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachinepreference">v1beta1.VirtualMachinePreference</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachinepreferencelist">v1beta1.VirtualMachinePreferenceList</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachineclusterpreference">v1beta1.VirtualMachineClusterPreference</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachineclusterpreferencelist">v1beta1.VirtualMachineClusterPreferenceList</a></p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_migrations_kubevirt_iov1alpha1">migrations.kubevirt.io/v1alpha1</h3>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="#_v1alpha1_migrationpolicy">v1alpha1.MigrationPolicy</a></p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_pool_kubevirt_iov1beta1">pool.kubevirt.io/v1beta1</h3>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="#_v1beta1_virtualmachinepool">v1beta1.VirtualMachinePool</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachinepoollist">v1beta1.VirtualMachinePoolList</a></p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_snapshot_kubevirt_iov1beta1">snapshot.kubevirt.io/v1beta1</h3>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="#_v1beta1_virtualmachinesnapshot">v1beta1.VirtualMachineSnapshot</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachinesnapshotlist">v1beta1.VirtualMachineSnapshotList</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachinesnapshotcontent">v1beta1.VirtualMachineSnapshotContent</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachinesnapshotcontentlist">v1beta1.VirtualMachineSnapshotContentList</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachinerestore">v1beta1.VirtualMachineRestore</a></p>
+</li>
+<li>
+<p><a href="#_v1beta1_virtualmachinerestorelist">v1beta1.VirtualMachineRestoreList</a></p>
+</li>
+</ul>
+</div>
 </div>
 </div>
 </div>
@@ -23166,21 +23331,36 @@ otherwise we will use the monitoring namespace.</p>
 </div>
 <table class="tableblock frame-all grid-all stretch">
 <colgroup>
-<col style="width: 42.8571%;">
-<col style="width: 57.1429%;">
+<col style="width: 16.6666%;">
+<col style="width: 61.1111%;">
+<col style="width: 22.2223%;">
 </colgroup>
 <thead>
 <tr>
 <th class="tableblock halign-left valign-middle">Name</th>
+<th class="tableblock halign-left valign-middle">Description</th>
 <th class="tableblock halign-left valign-middle">Schema</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
+<p><strong>abortReason</strong><br>
+<em>optional</em></p>
+</div></div></td>
+<td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
+<p>AbortReason is set when Cmd is Abort. Cancel marks the backup Failed (TTL expiry, or deleting a push-mode backup). Finalize marks a pull-mode backup Complete after the client finished pulling.</p>
+</div></div></td>
+<td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
+<p>string</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p><strong>backupName</strong><br>
 <em>optional</em></p>
 </div></div></td>
+<td class="tableblock halign-left valign-middle"><div class="content"></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p>string</p>
 </div></div></td>
@@ -23190,6 +23370,7 @@ otherwise we will use the monitoring namespace.</p>
 <p><strong>backupStartTime</strong><br>
 <em>optional</em></p>
 </div></div></td>
+<td class="tableblock halign-left valign-middle"><div class="content"></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p><a href="#_io_k8s_apimachinery_pkg_apis_meta_v1_time">io.k8s.apimachinery.pkg.apis.meta.v1.Time</a></p>
 </div></div></td>
@@ -23199,6 +23380,7 @@ otherwise we will use the monitoring namespace.</p>
 <p><strong>cmd</strong><br>
 <em>optional</em></p>
 </div></div></td>
+<td class="tableblock halign-left valign-middle"><div class="content"></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p>string</p>
 </div></div></td>
@@ -23208,6 +23390,7 @@ otherwise we will use the monitoring namespace.</p>
 <p><strong>incremental</strong><br>
 <em>optional</em></p>
 </div></div></td>
+<td class="tableblock halign-left valign-middle"><div class="content"></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p>string</p>
 </div></div></td>
@@ -23217,6 +23400,7 @@ otherwise we will use the monitoring namespace.</p>
 <p><strong>incrementalCreationTime</strong><br>
 <em>optional</em></p>
 </div></div></td>
+<td class="tableblock halign-left valign-middle"><div class="content"></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p><a href="#_io_k8s_apimachinery_pkg_apis_meta_v1_time">io.k8s.apimachinery.pkg.apis.meta.v1.Time</a></p>
 </div></div></td>
@@ -23226,6 +23410,7 @@ otherwise we will use the monitoring namespace.</p>
 <p><strong>mode</strong><br>
 <em>optional</em></p>
 </div></div></td>
+<td class="tableblock halign-left valign-middle"><div class="content"></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p>string</p>
 </div></div></td>
@@ -23235,6 +23420,7 @@ otherwise we will use the monitoring namespace.</p>
 <p><strong>skipQuiesce</strong><br>
 <em>optional</em></p>
 </div></div></td>
+<td class="tableblock halign-left valign-middle"><div class="content"></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p>boolean</p>
 </div></div></td>
@@ -23244,6 +23430,7 @@ otherwise we will use the monitoring namespace.</p>
 <p><strong>targetPath</strong><br>
 <em>optional</em></p>
 </div></div></td>
+<td class="tableblock halign-left valign-middle"><div class="content"></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p>string</p>
 </div></div></td>
@@ -25954,7 +26141,7 @@ otherwise we will use the monitoring namespace.</p>
 <em>optional</em></p>
 </div></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
-<p>Mode specifies the way the backup output will be received. Deleting an in-progress backup aborts it. A Pull backup deleted before its TTL expires is marked Complete; any other aborted backup is marked Failed.</p>
+<p>Mode specifies the way the backup output will be received. Deleting an in-progress Pull backup finalizes it as Complete (client finished pulling). TTL expiry, or deleting an in-progress Push backup, cancels the job and marks the backup Failed.</p>
 </div></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p>string</p>
@@ -26014,7 +26201,7 @@ otherwise we will use the monitoring namespace.</p>
 <em>optional</em></p>
 </div></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
-<p>TTLDuration limits the lifetime of a pull mode backup and its export, counting from CreationTimestamp. An in-progress backup that outlives it is aborted and marked Failed. When omitted, a reasonable default is applied.</p>
+<p>TTLDuration limits the lifetime of a pull mode backup and its export. When set, an in-progress backup past this duration (counting from CreationTimestamp) is cancelled and marked as Failed. Deleting the VirtualMachineBackup after a successful client pull still finalizes the backup as Complete. When omitted, a reasonable default is applied.</p>
 </div></div></td>
 <td class="tableblock halign-left valign-middle"><div class="content"><div class="paragraph">
 <p><a href="#_io_k8s_apimachinery_pkg_apis_meta_v1_duration">io.k8s.apimachinery.pkg.apis.meta.v1.Duration</a></p>
